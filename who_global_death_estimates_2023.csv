@@ -1,6 +1,4 @@
-Cause,Deaths (000s),% of total deaths,Cumulative % of total deaths,"CDR 
-(per 100 000 
-population)"
+Cause,Deaths (000s),% of total deaths,Cumulative % of total deaths,CDR (per 100 000 population)
 Ischaemic heart disease,"9,469 ",15.5,15.5,117.3
 Stroke,"6,840 ",11.2,26.7,84.7
 Chronic obstructive pulmonary disease,"3,623 ",5.9,32.6,44.9
